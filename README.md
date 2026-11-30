@@ -2,8 +2,6 @@
 
 Extracts static meshes (glb) and textures (PNG) from Unreal Engine 5.0 to 5.5 `.uasset` files. Supports browser-based level preview with `--preview`. Not requires Unreal engine installation!
 
-This is a fork of [Prikalel/unreal-assets-to-glb](https://github.com/Prikalel/unreal-assets-to-glb); see [Changes in this fork](#changes-in-this-fork).
-
 installation:
 
 ```
