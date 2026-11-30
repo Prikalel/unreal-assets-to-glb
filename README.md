@@ -7,6 +7,7 @@ installation:
 ```
 pip install unreal-assets-to-glb        # gets the latest = for UE 5.5 assets (pip package version 5.5.0)
 pip install unreal-assets-to-glb==4.27.2.0   # if you want to parse UE 4.27 assets
+pip install unreal-assets-to-glb==5.2.0   # if you want to parse UE 5.2 assets
 ```
 
 ## Example
