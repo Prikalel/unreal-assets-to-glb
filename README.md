@@ -7,9 +7,20 @@ This is a fork of [Prikalel/unreal-assets-to-glb](https://github.com/Prikalel/un
 installation:
 
 ```
-pip install git+https://github.com/Hellmark/unreal-assets-to-glb@5.5   # this fork, UE 5.0 to 5.5 assets
-pip install unreal-assets-to-glb==4.27.2.0   # upstream's package, if you want to parse UE 4.27 assets
+pip install unreal-assets-to-glb
 ```
+
+## Versions
+
+Each release of the `unreal-assets-to-glb` package targets a specific Unreal Engine version:
+
+| Version | Unreal Engine |
+| --- | --- |
+| `4.27.2.0` | UE 4.27.2 |
+| `5.5.0` | UE 5.5 |
+| `5.2.0` | UE 5.2 |
+
+To parse assets from a particular engine version, install the matching package version, e.g. `pip install unreal-assets-to-glb==5.5.0`.
 
 ## Example
 

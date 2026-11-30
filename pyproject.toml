@@ -5,8 +5,8 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "unreal-assets-to-glb"
 # Version mirrors the targeted Unreal Engine version (UE 4.27.2 -> "4.27.2.0",
-# UE 5.5 -> "5.5.0"). It is read dynamically from uasset.__version__ so the same
-# pyproject.toml can be reused on every feature branch.
+# UE 5.2 -> "5.2.0", UE 5.5 -> "5.5.0"). It is read dynamically from
+# uasset.__version__ so the same pyproject.toml can be reused on every feature branch.
 dynamic = ["version"]
 description = "Extract static meshes (.glb) and base-color textures (.png) from uncooked Unreal Engine .uasset files, with an optional browser level preview."
 readme = "README.md"
